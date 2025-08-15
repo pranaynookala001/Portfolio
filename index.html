@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venkata Nookala - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">PN</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Pranay Nookala</span>
+                </h1>
+                <p class="hero-subtitle">Software Engineer & Full-Stack Developer</p>
+                <p class="hero-description">
+                    Passionate about creating innovative solutions and building scalable applications. 
+                    Experienced in modern web technologies and cloud platforms.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I’m Pranay Nookala, a Computer Engineering student at Purdue University concentrating in Artificial Intelligence and Machine Learning. I’m deeply curious about how technology can be used to solve real-world problems, and I enjoy breaking down complex challenges into elegant, efficient solutions.
+                        I bring a strong foundation in software engineering, algorithms, and systems thinking, paired with a drive to continuously learn and improve.
+                        Outside of coding, I'm a huge basketball fan (go mavs!), and I love to paint and play the electric guitar.
+                        I’m motivated by the opportunity to create software that makes an impact, whether through building tools that simplify everyday life or designing systems that scale to meet global challenges.
+                    </p>
+                    <p>
+                        My journey in technology has equipped me with expertise in modern frameworks, 
+                        cloud platforms, and best practices in software development. I'm always eager 
+                        to learn new technologies and contribute to meaningful projects.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Machine Learning Intern</h3>
+                            <span class="company">SNO Corp</span>
+                            <span class="duration">June 2025 - Present</span>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Improved anomaly detection accuracy by 28.5%, measured via F1-score, by engineering a windowed autoencoder pipeline using scikit-learn, Pandas, and time-series segmentation</li>
+                            <li>Reduced mean-time-to-repair by 67.3% by engineering a LangChain-based agent system that automated root cause analysis, generated targeted action plans, and delivered recovery insights across operational workflows</li>
+                            <li>Accelerated operator decision-making by 52% by deploying a GPT-4 model on a hybrid cloud infrastructure using AWS EKS (managed Kubernetes) and integrating it with real-time AI diagnostic agents</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Software Engineer Intern</h3>
+                            <span class="company">Hamilton Ventures</span>
+                            <span class="duration">Jan 2025 – May 2025</span>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Increased startup sourcing efficiency by 87.2% by automating extraction and scoring of 1,350+ Series A startups using Java, Spring Boot, and Perplexity's LLM, with continuous deployment via CI/CD pipelines</li>
+                            <li>Achieved 28% improvement in investment recommendations, based on ROI simulations, by training reinforcement learning agents (DQN, PPO) in Gymnasium using Stable-Baselines3 and financial time series</li>
+                            <li>Reduced manual filtering by 63.2% by building integrating LLM outputs in full-stack Flask + JavaScript app</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Project Manager | Consultant</h3>
+                            <span class="company">Purdue Solutions Consulting</span>
+                            <span class="duration">Aug 2024 – Present</span>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Drove 206% growth in sponsor outreach by designing an executing a data-driven acquisition strategy</li>
+                            <li>Led a 7-person agile team to deliver a market entry plan projecting 18% client revenue growth</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>InsightDash — KPI Analytics Dashboard</h3>
+                        <p>Data Engineer (July 2025 - Present). Reduced manual reporting time by 74% with a Python ETL that merges PostgreSQL, MongoDB, REST, and CSV sources. Built interactive Power BI dashboards to monitor product KPIs and detect anomalies.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>SQL</span>
+                            <span>NoSQL</span>
+                            <span>Power BI</span>
+                            <span>Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pranaynookala001/InsightDash" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Simulated Trader — Backtesting Engine</h3>
+                        <p>Software Developer (June 2025 – Aug 2025). Backtested a C++ moving-average crossover on 90+ years of S&P 500 data, achieving 7% annualized return and 35% drawdown reduction. Cross-language architecture with C++ and Java Swing; analytics include Sharpe, CAGR, and trade logs.</p>
+                        <div class="project-tech">
+                            <span>C++</span>
+                            <span>C#</span>
+                            <span>Java</span>
+                            <span>Swing</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pranaynookala001/SimulatedTrader" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>PurdueGo — Mobile Scheduling App</h3>
+                        <p>Full-Stack Mobile Developer (April 2025 – July 2025). Scaled to 350+ users with a cross-platform React Native + Flask app. Integrated Purdue’s course API to generate custom schedules based on class, dining, and transit preferences.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/pranaynookala001/PurdueGo2025" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">React</span>
+                        <span class="skill-item">Vue.js</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">HTML/CSS</span>
+                        <span class="skill-item">TypeScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Node.js</span>
+                        <span class="skill-item">Express</span>
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">Flask</span>
+                        <span class="skill-item">REST APIs</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">MongoDB</span>
+                        <span class="skill-item">PostgreSQL</span>
+                        <span class="skill-item">MySQL</span>
+                        <span class="skill-item">Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">AWS</span>
+                        <span class="skill-item">CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:vpk.nookala@gmail.com" target="_blank">vpk.nookala@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <p><a href="https://linkedin.com/in/pranay-nookala" target="_blank">linkedin.com/in/pranay-nookala</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <p><a href="https://github.com/pranaynookala001" target="_blank">github.com/pranaynookala001</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Venkata Nookala. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
